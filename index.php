@@ -10,9 +10,9 @@
     <meta property="og:description"
         content="Easily convert dates between different formats and languages with our user-friendly Windows app.">
     <meta property="og:image" content="HomePage/img/logo.png">
+    <link rel="stylesheet" href="HomePage/HomePage.css">
     <meta property="og:url" content="https://yourwebsite.com">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="HomePage/HomePage.css">
     <script src="https://unpkg.com/scrollreveal" defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
@@ -32,7 +32,7 @@
             <a class="header-btn" id="header-btn-features" href="#section-features">Features</a>
             <a class="header-btn" id="header-btn-about" href="#section-about">About</a>
             <a class="header-btn" id="header-btn-download" href="#section-download">Download</a>
-            <a class="header-btn" id="header-btn-contact" href="#section-contact">Contact</a>
+            <a class="header-btn" id="header-btn-contact" href="#section-footer">Contact</a>
         </nav>
         <div class="user">
             <i class="fa-solid fa-user"></i>
@@ -61,46 +61,25 @@
         </section>
 
         <!-- Features -->
-        <section class="section-features" id="section-features">
-            <h2 class="section-feature-title">Features</h2>
-            <div class="features-cards">
-                <div class="features-card">
-                    <i class="fas fa-calendar-alt fa-3x mb-3"></i>
-                    <h3>Multi-Language Support</h3>
-                    <p>Convert dates in multiple languages including English and Persian.</p>
-                </div>
-                <div class="features-card">
-                    <i class="fas fa-sync-alt fa-3x mb-3"></i>
-                    <h3>Easy Conversion</h3>
-                    <p>Quickly switch between different date formats with ease.</p>
-                </div>
-                <div class="features-card">
-                    <i class="fas fa-user-friends fa-3x mb-3"></i>
-                    <h3>User-Friendly</h3>
-                    <p>Simple and intuitive interface for everyone.</p>
-                </div>
-            </div>
-        </section>
+        <?php
+        include("HomePage/Features.php");
+        ?>
 
         <!-- About -->
-        <section class="section-about" id="section-about">
-            <h2 class="section-about-title">About</h2>
-            <p id="about-text">
-                Date Converter is a modern tool for converting dates between calendars and languages. It has an
-                intuitive UI, multi-language support, and works seamlessly on Windows systems.
-            </p>
-        </section>
+        <?php
+        include("HomePage/About.php");
+        ?>
 
         <!-- Download -->
-        <section class="section-download" id="section-download">
-            <div class="section-download-cover">
-                <h2 class="section-download-title">Download our software from here</h2>
-                <a href="Download File/Date Converter Setup V1.exe" download class="download-btn">
-                    Download Here
-                </a>
-            </div>
-        </section>
+        <?php
+        include("HomePage/Download.php");
+        ?>
     </main>
+
+    <footer id="section-footer" class="section-footer">
+        © 2025 Gioca-Tech. All rights reserved.
+    </footer>
+
 
     <!-- Connect JS -->
     <script src="HomePage/HomePage.js"></script>

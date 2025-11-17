@@ -157,66 +157,11 @@ hamburger.addEventListener('click', () => {
 });
 
 //HideOrShow
-const hero = document.getElementById("section-hero");
-const heroBtn = document.getElementById("header-btn-hero");
-
-const features = document.getElementById("section-features");
-const featuresBtn = document.getElementById("header-btn-features");
-
-const about = document.getElementById("section-about");
-const aboutBtn = document.getElementById("header-btn-about");
-
-const download = document.getElementById("section-download");
-const downloadBtn = document.getElementById("header-btn-download");
 
 
 
-featuresBtn.addEventListener("click", () => {
-    if (features.style.display === "none") {
-        features.style.display = "flex"
-        about.style.display = "none";
-        download.style.display = "none";
-    } else {
-        features.style.display = "flex"
-        about.style.display = "none";
-        download.style.display = "none";
-    }
-});
-
-aboutBtn.addEventListener("click", () => {
-    if (about.style.display === "none") {
-        about.style.display = "flex";
-        about.style.opacity = 1;
-        features.style.display = "none";
-        download.style.display = "none";
-    } else {
-        about.style.display = "flex";
-        about.style.opacity = 1;
-        features.style.display = "none";
-        download.style.display = "none";
-    }
-});
-
-downloadBtn.addEventListener("click", () => {
-    if (download.style.display === "none") {
-        download.style.display = "flex"
-        about.style.display = "none";
-        features.style.display = "none";
-    } else {
-        download.style.display = "flex"
-        about.style.display = "none";
-        features.style.display = "none";
-    }
-});
-
-function goDownload() {
-    if (download.style.display === "none") {
-        download.style.display = "flex"
-        about.style.display = "none";
-        features.style.display = "none";
-    } else {
-        download.style.display = "flex"
-        about.style.display = "none";
-        features.style.display = "none";
-    }
+//donload click
+function scrollToSection(e, id) {
+    e.preventDefault();
+    window.location.href = "index.php?page=about#" + id;
 }
